@@ -1,0 +1,1067 @@
+#name My language
+  (incomplete)	  (incomplete)
+  ·  account bound	  ·  account bound
+ (each 	 (each 
+ (key refused)	 (key refused)
+ (rate limit or no credit)	 (rate limit or no credit)
+ (your alert: 	 (your alert: 
+ copper	 copper
+ failed (	 failed (
+ for 	 for 
+ gold, 	 gold, 
+ items) for 	 items) for 
+ more (	 more (
+ more sales; see the Trading Post window	 more sales; see the Trading Post window
+ pcs)	 pcs)
+ sales (	 sales (
+ silver, 	 silver, 
+%d seconds	%d seconds
+%d silver	%d silver
+%lld days	%lld days
+(Look > opacity)	(Look > opacity)
+(each %s)	(each %s)
+(from the wiki; the API does not know this code)	(from the wiki; the API does not know this code)
+(have 	(have 
+(no routes)	(no routes)
+(none)	(none)
+(not needed for a local model)	(not needed for a local model)
+(pick)	(pick)
+(undercut)	(undercut)
+) for 	) for 
+); using 	); using 
++ %d without price	+ %d without price
++ Events	+ Events
++ LFG	+ LFG
++ currencies or other requirements	+ currencies or other requirements
++list	+list
+, items: 	, items: 
+-- new --	-- new --
+. The best one:	. The best one:
+1 hour	1 hour
+10 minutes	10 minutes
+100 silver = 1 gold. Mark the item as favorite in its Trading Post card.	100 silver = 1 gold. Mark the item as favorite in its Trading Post card.
+12-hour clock	12-hour clock
+24 hours	24 hours
+A few times	A few times
+A friend's own sound	A friend's own sound
+A single summary (recommended)	A single summary (recommended)
+AFK, combat and do-not-disturb keys	AFK, combat and do-not-disturb keys
+AI	AI
+AI: API key, provider and model	AI: API key, provider and model
+API key	API key
+API key##aik	API key##aik
+API offline, will retry	API offline, will retry
+About %d min without a key press or movement.	About %d min without a key press or movement.
+Achievement	Achievement
+Active listings	Active listings
+Add	Add
+Add a shared one (TCPE1;...):	Add a shared one (TCPE1;...):
+Add events with the + button in Upcoming or right click in Timeline.	Add events with the + button in Upcoming or right click in Timeline.
+Add friend	Add friend
+Add friends to give them their own sound.	Add friends to give them their own sound.
+Add items with "+list" or materials from Crafting.	Add items with "+list" or materials from Crafting.
+Add materials to the list	Add materials to the list
+Add pasted list	Add pasted list
+Add rule	Add rule
+Add site	Add site
+Add step	Add step
+Add to list	Add to list
+Add to my timers	Add to my timers
+Add to route	Add to route
+Add usual gold-selling phrases	Add usual gold-selling phrases
+Address##aiu	Address##aiu
+Adverts written in chat since you entered this map (15 min). The in-game group finder listings are not included.	Adverts written in chat since you entered this map (15 min). The in-game group finder listings are not included.
+Agony Resistance	Agony Resistance
+Alarm clock	Alarm clock
+Alert	Alert
+Alert me when I enter combat	Alert me when I enter combat
+Alert on entering combat	Alert on entering combat
+Alert sound	Alert sound
+Alert words	Alert words
+Alert, sound, name, hide, add to route	Alert, sound, name, hide, add to route
+Alerts	Alerts
+Alerts in: 	Alerts in: 
+All	All
+All hidden	All hidden
+All hidden ones come back	All hidden ones come back
+All set. This window closes when the first message arrives.	All set. This window closes when the first message arrives.
+All tabs	All tabs
+Already in your language.	Already in your language.
+Also open in its own window	Also open in its own window
+Also recognise [Item name] written as text	Also recognise [Item name] written as text
+Always	Always
+Always keep the last (messages) visible	Always keep the last (messages) visible
+Always show resize bars	Always show resize bars
+Always show the resize bars (otherwise only with the mouse over)	Always show the resize bars (otherwise only with the mouse over)
+Always visible	Always visible
+An API key from your provider (or a model on your own PC) is required: no provider lets a third-party app sign in with your chat account. The key is stored unencrypted in your settings file on this computer and never goes into profiles or exports. Only what you type is sent (and, if you tick it, the latest chat messages). The AI cannot see the game and nothing is typed into chat for you.	An API key from your provider (or a model on your own PC) is required: no provider lets a third-party app sign in with your chat account. The key is stored unencrypted in your settings file on this computer and never goes into profiles or exports. Only what you type is sent (and, if you tick it, the latest chat messages). The AI cannot see the game and nothing is typed into chat for you.
+And it is said by	And it is said by
+Anti-AFK (idle warning)	Anti-AFK (idle warning)
+Anti-AFK ON (click to turn off)	Anti-AFK ON (click to turn off)
+Anti-AFK and combat alert	Anti-AFK and combat alert
+Anti-AFK and combat alert (also in Tabs)	Anti-AFK and combat alert (also in Tabs)
+Anti-AFK off (click to turn on)	Anti-AFK off (click to turn on)
+Anti-AFK: warning, sound, timer	Anti-AFK: warning, sound, timer
+Any message	Any message
+Any phrase missing in your language shows in English. You can add or fix languages with .tsv files in the languages folder.	Any phrase missing in your language shows in English. You can add or fix languages with .tsv files in the languages folder.
+Anyone with the file can use your keys: do not share it.	Anyone with the file can use your keys: do not share it.
+Apertium (free, no key; few languages)	Apertium (free, no key; few languages)
+Apertium has no such language pair.	Apertium has no such language pair.
+Argentina	Argentina
+Arrows: change the order. Unticked ones go under "More". Settings is always shown.	Arrows: change the order. Unticked ones go under "More". Settings is always shown.
+Artificial intelligence	Artificial intelligence
+Ask anything about the game. Nothing is saved: the conversation is gone when you close the game.	Ask anything about the game. Nothing is saved: the conversation is gone when you close the game.
+Ask the AI about this message	Ask the AI about this message
+Asking the wiki...	Asking the wiki...
+Assistant (AI and translator)	Assistant (AI and translator)
+Assistant###tcp_ai	Assistant###tcp_ai
+Assistant: AI and translator	Assistant: AI and translator
+At most one every (seconds)	At most one every (seconds)
+At most, individual ones	At most, individual ones
+Auto route	Auto route
+Auto route (2 h)	Auto route (2 h)
+Automatic (	Automatic (
+Automatic: %d asked · %d waiting after a failure · %d over the per-minute limit	Automatic: %d asked · %d waiting after a failure · %d over the per-minute limit
+Axe	Axe
+BROADCAST	BROADCAST
+Background	Background
+Background (PNG, JPG or GIF)	Background (PNG, JPG or GIF)
+Background for this tab	Background for this tab
+Background highlight	Background highlight
+Background: text stays readable. In combat: tick which windows dim (needs "Dim" in General).	Background: text stays readable. In combat: tick which windows dim (needs "Dim" in General).
+Bank	Bank
+Bar position	Bar position
+Bell	Bell
+Big event or taxi alert	Big event or taxi alert
+Blink	Blink
+Border	Border
+Border width	Border width
+Bottom	Bottom
+Bought	Bought
+Bubble	Bubble
+Build 	Build 
+Build template	Build template
+Built-in schedule (September 2026)	Built-in schedule (September 2026)
+Button bar	Button bar
+Button size	Button size
+Buttons (favorite, list, copy...)	Buttons (favorite, list, copy...)
+Buttons and Post	Buttons and Post
+Buy now	Buy now
+Buy order	Buy order
+Buy price (what you get when selling)	Buy price (what you get when selling)
+Buying it ready made:	Buying it ready made:
+Buying the materials:	Buying the materials:
+Buzz	Buzz
+Cached	Cached
+Canary Is.	Canary Is.
+Cancel	Cancel
+Card when the mouse is over an item or skill	Card when the mouse is over an item or skill
+Catalogue incomplete: some parts are missing (what arrived is searchable).	Catalogue incomplete: some parts are missing (what arrived is searchable).
+Central Europe	Central Europe
+Channel	Channel
+Channel colours:	Channel colours:
+Channels:	Channels:
+Character	Character
+Character name	Character name
+Character:	Character:
+Character: 	Character: 
+Characters	Characters
+Characters named in "You have"	Characters named in "You have"
+Chat	Chat
+Chat (mentions, friends, taxi)	Chat (mentions, friends, taxi)
+Chat codes	Chat codes
+Chat codes###tcp_codes	Chat codes###tcp_codes
+Chat font (.ttf)	Chat font (.ttf)
+Chat translator: service, language, automatic	Chat translator: service, language, automatic
+Chat view (full, tabs, invisible)	Chat view (full, tabs, invisible)
+Cheap things do not fill the chat with numbers. It counts the whole stack.	Cheap things do not fill the chat with numbers. It counts the whole stack.
+Checking the Trading Post...	Checking the Trading Post...
+Chicago	Chicago
+Chime	Chime
+Chinese	Chinese
+Chord	Chord
+Clean chat	Clean chat
+Clean chat and handles	Clean chat and handles
+Clean chat per tab	Clean chat per tab
+Clear	Clear
+Clear history	Clear history
+Click	Click
+Click to copy	Click to copy
+Click to copy the code	Click to copy the code
+Click to copy; paste it in the game chat with Ctrl+V.	Click to copy; paste it in the game chat with Ctrl+V.
+Click to open the chat	Click to open the chat
+Click: copy the text	Click: copy the text
+Click: copy waypoint	Click: copy waypoint
+Click: copy waypoint. Right click: follow, alert, hide...	Click: copy waypoint. Right click: follow, alert, hide...
+Click: full details	Click: full details
+Close	Close
+Close conversation	Close conversation
+Close it by itself after	Close it by itself after
+Code copied: share it with anyone.	Code copied: share it with anyone.
+Codes	Codes
+Coin	Coin
+Coins	Coins
+Colombia	Colombia
+Colour	Colour
+Colours, fonts and backgrounds	Colours, fonts and backgrounds
+Combat opacity	Combat opacity
+Combat sound	Combat sound
+Commander broadcast	Commander broadcast
+Compact	Compact
+Compact card: details beside the icon	Compact card: details beside the icon
+Compares your account every 5 minutes: loot, rewards and purchases. Not instant.	Compares your account every 5 minutes: loot, rewards and purchases. Not instant.
+Concentration	Concentration
+Condition Damage	Condition Damage
+Connected to the API	Connected to the API
+Connections	Connections
+Conversations	Conversations
+Copied line %d	Copied line %d
+Copied: paste it in guild chat	Copied: paste it in guild chat
+Copies the note line by line. It also has a key bind.	Copies the note line by line. It also has a key bind.
+Copy	Copy
+Copy /w	Copy /w
+Copy all	Copy all
+Copy as text	Copy as text
+Copy code	Copy code
+Copy current step and advance	Copy current step and advance
+Copy line by line (to paste in game)	Copy line by line (to paste in game)
+Copy message	Copy message
+Copy my design	Copy my design
+Copy my list	Copy my list
+Copy name	Copy name
+Copy point	Copy point
+Copy selection	Copy selection
+Copy text only	Copy text only
+Copy the name	Copy the name
+Copy the translation	Copy the translation
+Copy waypoint	Copy waypoint
+Copy whisper (/w)	Copy whisper (/w)
+Corners	Corners
+Cost (partial):	Cost (partial):
+Could it be one of these? (the wiki shows them, I am not sure):	Could it be one of these? (the wiki shows them, I am not sure):
+Could not connect.	Could not connect.
+Could not reach the translation service	Could not reach the translation service
+Could not reach the wiki.	Could not reach the wiki.
+Could not save.	Could not save.
+Could not start the connection.	Could not start the connection.
+Could not translate: 	Could not translate: 
+Count as a mention	Count as a mention
+Counts as away after (idle seconds)	Counts as away after (idle seconds)
+Counts bags, bank, materials and TP.	Counts bags, bank, materials and TP.
+Crafting	Crafting
+Current view	Current view
+Dagger	Dagger
+Daily reset in %s  |  weekly in %s	Daily reset in %s  |  weekly in %s
+Days:	Days:
+Decode	Decode
+DeepL (your key, there is a free plan)	DeepL (your key, there is a free plan)
+DeepL key##trk	DeepL key##trk
+Default	Default
+Default order	Default order
+Default sound	Default sound
+Defense	Defense
+Delay before it shows (seconds)	Delay before it shows (seconds)
+Delete	Delete
+Delete from this window	Delete from this window
+Delete route	Delete route
+Delete selection	Delete selection
+Delete this note?	Delete this note?
+Delete this rule	Delete this rule
+Description	Description
+Design applied.	Design applied.
+Detached tabs	Detached tabs
+Details	Details
+Details###tcp_card	Details###tcp_card
+Detect	Detect
+Dim	Dim
+Dim in combat	Dim in combat
+Discord webhook	Discord webhook
+Dismiss the other 	Dismiss the other 
+Do not disturb	Do not disturb
+Do not disturb ON: no sounds or alerts (click to turn off)	Do not disturb ON: no sounds or alerts (click to turn off)
+Do not disturb: mute sounds and alerts	Do not disturb: mute sounds and alerts
+Do nothing	Do nothing
+Done	Done
+Doorbell	Doorbell
+Double beep	Double beep
+Download diagnostics	Download diagnostics
+Download failed (no connection to the API?). It retries by itself.	Download failed (no connection to the API?). It retries by itself.
+Download names (items, skills, traits) in the background at start	Download names (items, skills, traits) in the background at start
+Downloading names (first time only; you can already search)...	Downloading names (first time only; you can already search)...
+Downloading names...	Downloading names...
+Downloading...	Downloading...
+Drag it with the mouse. It has its own opacity under Look > Opacity of each window.	Drag it with the mouse. It has its own opacity under Look > Opacity of each window.
+Drag to resize	Drag to resize
+Draw emojis (off shows the :plain: text)	Draw emojis (off shows the :plain: text)
+Drop	Drop
+Duplicate	Duplicate
+Dutch	Dutch
+Each button copies the command: in game open the chat, paste (Ctrl+V) and send.	Each button copies the command: in game open the chat, paste (Ctrl+V) and send.
+Edit	Edit
+Edit tab	Edit tab
+Effects	Effects
+Effects like Drunk or Parasites have chat codes, but the Guild Wars 2 API does not always include them. The ones we already know are listed below; if one is missing, enter its code and a name here and it will show with that name in chat. Normal boons and conditions are in the Skills tab.	Effects like Drunk or Parasites have chat codes, but the Guild Wars 2 API does not always include them. The ones we already know are listed below; if one is missing, enter its code and a name here and it will show with that name in chat. Normal boons and conditions are in the Skills tab.
+Elementalist	Elementalist
+Elite	Elite
+Emo	Emo
+Emojis and items in chat	Emojis and items in chat
+Emojis and phrases	Emojis and phrases
+Emotes	Emotes
+Empty = the default.	Empty = the default.
+Enable it if it does not start by itself.	Enable it if it does not start by itself.
+Engineer	Engineer
+English	English
+Enter your LibreTranslate server address (https://...).	Enter your LibreTranslate server address (https://...).
+Error	Error
+Estimate what you keep when selling (after the 15% fee)	Estimate what you keep when selling (after the 15% fee)
+Event timers	Event timers
+Event timers###tcp_ev	Event timers###tcp_ev
+Events	Events
+Events and timers	Events and timers
+Events you hid (click to restore):	Events you hid (click to restore):
+Events: Chat is loaded.	Events: Chat is loaded.
+Example with 3 min: they talk and it sounds; while they keep going it stays quiet until there is a pause. Each friend and tab can have its own time.	Example with 3 min: they talk and it sounds; while they keep going it stays quiet until there is a pause. Each friend and tab can have its own time.
+Expertise	Expertise
+Export to .txt	Export to .txt
+Extra clocks (for friends abroad):	Extra clocks (for friends abroad):
+Fall	Fall
+Fanfare	Fanfare
+Favorite	Favorite
+Favorite sold! x	Favorite sold! x
+Favorites	Favorites
+Ferocity	Ferocity
+Fill in:	Fill in:
+Filters and profiles	Filters and profiles
+Filters, words and profiles	Filters, words and profiles
+Fires when a message has one of them and a [&...] code.	Fires when a message has one of them and a [&...] code.
+Fix the extra \\ backslashes the game adds to codes (\\[&...\\], \\o/)	Fix the extra \\ backslashes the game adds to codes (\\[&...\\], \\o/)
+Flash on the taskbar if the game is not in front	Flash on the taskbar if the game is not in front
+Flash on the taskbar when you are in another window	Flash on the taskbar when you are in another window
+Focus	Focus
+Follow and warn	Follow and warn
+Follow: warns before it starts	Follow: warns before it starts
+Font size	Font size
+Forever	Forever
+Forget this person	Forget this person
+Fr	Fr
+French	French
+Friend (alerts and is marked)	Friend (alerts and is marked)
+Friend talking on and on: quiet after a sound (min, 0 = always)	Friend talking on and on: quiet after a sound (min, 0 = always)
+Friends	Friends
+Friends and mentions	Friends and mentions
+Friends###tcp_friends	Friends###tcp_friends
+Friends: nickname, colour, highlight	Friends: nickname, colour, highlight
+From the wiki, %s ago	From the wiki, %s ago
+From what you follow (or world bosses), without overlaps.	From what you follow (or world bosses), without overlaps.
+Full	Full
+G	G
+Gains	Gains
+Game (UTC)	Game (UTC)
+General	General
+German	German
+Gold and sales: turn on the gains tracker and add your API key to see them.	Gold and sales: turn on the gains tracker and add your API key to see them.
+Gold earned	Gold earned
+Gong	Gong
+Got it	Got it
+Greatsword	Greatsword
+Group repeated messages (x2, x3...)	Group repeated messages (x2, x3...)
+Group sales until they add up to (silver; 0 = each)	Group sales until they add up to (silver; 0 = each)
+Groups	Groups
+Groups nearby	Groups nearby
+Groups nearby###tcp_groups	Groups nearby###tcp_groups
+Guardian	Guardian
+Guild	Guild
+Guild MotD	Guild MotD
+Guild Wars 2 recipe	Guild Wars 2 recipe
+Guild missions, meetups, your own bosses...	Guild missions, meetups, your own bosses...
+Guilds:	Guilds:
+Hammer	Hammer
+Handy to ask what someone meant. They are sent to the provider with your question.	Handy to ask what someone meant. They are sent to the provider with your question.
+Harp	Harp
+Heal	Heal
+Healing Power	Healing Power
+Hide	Hide
+Hide after X minutes	Hide after X minutes
+Hide if it contains	Hide if it contains
+Hide messages older than (min, 0 = never)	Hide messages older than (min, 0 = never)
+Hide this event	Hide this event
+Hide while the map is open	Hide while the map is open
+Highlight	Highlight
+History size	History size
+Horn	Horn
+Hotkeys	Hotkeys
+How many come back	How many come back
+How many you own	How many you own
+How many you own (uses the API)	How many you own (uses the API)
+How much to show:	How much to show:
+I do not know the language.	I do not know the language.
+I write in	I write in
+Icon	Icon
+Idle	Idle
+Idle counter	Idle counter
+Idle time. Drag it anywhere.	Idle time. Drag it anywhere.
+Idle warning (anti AFK)	Idle warning (anti AFK)
+If a message matches, it does what you tick. At least one word or one person is needed.	If a message matches, it does what you tick. At least one word or one person is needed.
+If a service fails (quota used up, down), try another free one	If a service fails (quota used up, down), try another free one
+If an effect is missing, paste its code in "Decode" or name it above: it is saved in your list.	If an effect is missing, paste its code in "Decode" or name it above: it is saved in your list.
+If it says any of	If it says any of
+If they talk before that time is up, the timer restarts (silently)	If they talk before that time is up, the timer restarts (silently)
+If you sell ~	If you sell ~
+If you type and nothing shows up, update Events: Chat in Nexus.	If you type and nothing shows up, update Events: Chat in Nexus.
+Image opacity	Image opacity
+Import	Import
+Import profile from clipboard	Import profile from clipboard
+Import route (TCPR1|...):	Import route (TCPR1|...):
+In %s: %s (%s)	In %s: %s (%s)
+In channels:	In channels:
+In combat	In combat
+In combat, a window is fully visible while the mouse is over the chat	In combat, a window is fully visible while the mouse is over the chat
+In flight	In flight
+Include API keys and the Discord link	Include API keys and the Discord link
+Include items not sold on the TP (large download)	Include items not sold on the TP (large download)
+Indicators	Indicators
+Indicators only	Indicators only
+Instances	Instances
+Instructions##ais	Instructions##ais
+Invalid DeepL address.	Invalid DeepL address.
+Invalid language.	Invalid language.
+Invisible	Invisible
+It only changes which buttons are on the bar, what the item card shows and the taxi alerts. Everything else stays as you set it.	It only changes which buttons are on the bar, what the item card shows and the taxi alerts. Everything else stays as you set it.
+It only flashes while the game is not in front. It is the game's own button on the Windows taskbar.	It only flashes while the game is not in front. It is the game's own button on the Windows taskbar.
+Italian	Italian
+Item	Item
+Item cards	Item cards
+Item hover card	Item hover card
+Items	Items
+Items picked up	Items picked up
+Japanese	Japanese
+Join party	Join party
+Join squad	Join squad
+Keep history between sessions (this PC only)	Keep history between sessions (this PC only)
+Keep last visible##fk	Keep last visible##fk
+Key (if needed)##trk	Key (if needed)##trk
+Keys	Keys
+Keywords	Keywords
+Knock	Knock
+Known effects	Known effects
+Korean	Korean
+LFG	LFG
+LM Studio (on your PC)	LM Studio (on your PC)
+Language	Language
+Languages to translate (none ticked: all except yours):	Languages to translate (none ticked: all except yours):
+Last (minutes)	Last (minutes)
+Last service that answered:	Last service that answered:
+Latest game chat messages:\n	Latest game chat messages:\n
+Latest hidden	Latest hidden
+Latest sales	Latest sales
+Leave screenshot mode	Leave screenshot mode
+Legendary: made in the Mystic Forge. The API has no recipe for it; see the sites below.	Legendary: made in the Mystic Forge. The API has no recipe for it; see the sites below.
+Level	Level
+Level up	Level up
+LibreTranslate (your server or key)	LibreTranslate (your server or key)
+Limit per minute	Limit per minute
+Line spacing	Line spacing
+Lingva (free, no key or account)	Lingva (free, no key or account)
+Lingva servers##trl	Lingva servers##trl
+Listen	Listen
+Listen to all	Listen to all
+Loading...	Loading...
+Lock position and size	Lock position and size
+Longbow	Longbow
+Look	Look
+Looking for a recipe...	Looking for a recipe...
+Looking it up...	Looking it up...
+Looking up the recipe...	Looking up the recipe...
+Lookup websites	Lookup websites
+Lookup websites (https only). Use {id}, {name} or {code} in the address.	Lookup websites (https only). Use {id}, {name} or {code} in the address.
+Los Angeles	Los Angeles
+M	M
+Mace	Mace
+Makes:	Makes:
+Manual	Manual
+Manually (right click)	Manually (right click)
+Map	Map
+Map location	Map location
+Mark as read	Mark as read
+Mark everything as read	Mark everything as read
+Master volume	Master volume
+Material cost:	Material cost:
+Materials	Materials
+Maximum reply length	Maximum reply length
+Mention sound (or remove it)	Mention sound (or remove it)
+Mention, keyword or friend	Mention, keyword or friend
+Mentions	Mentions
+Mentions and favourites only	Mentions and favourites only
+Mesmer	Mesmer
+Messages received	Messages received
+Mexico City	Mexico City
+Minimal (recommended to start)	Minimal (recommended to start)
+Minimize	Minimize
+Minutes##fm	Minutes##fm
+Mo	Mo
+Model names change over time: if you get a model error, use one your provider offers.	Model names change over time: if you get a model error, use one your provider offers.
+Model##aim	Model##aim
+More	More
+MotD	MotD
+Mute	Mute
+Mute someone	Mute someone
+Muted for %d more min	Muted for %d more min
+Muted forever	Muted forever
+My buy orders	My buy orders
+My chat rules	My chat rules
+My events	My events
+My favorites always notify, whatever the limits	My favorites always notify, whatever the limits
+My route	My route
+MyMemory (free, no key or account)	MyMemory (free, no key or account)
+MyMemory has a free daily quota; when it runs out, translating fails until the next day. For heavy use, pick another service.	MyMemory has a free daily quota; when it runs out, translating fails until the next day. For heavy use, pick another service.
+MyMemory's free daily quota is used up. Try tomorrow or pick another service.	MyMemory's free daily quota is used up. Try tomorrow or pick another service.
+NPC text	NPC text
+Name	Name
+Name it	Name it
+Name languages	Name languages
+Name languages:	Name languages:
+Name, icon and price on [&...] chat codes	Name, icon and price on [&...] chat codes
+Name: Raid, WvW...	Name: Raid, WvW...
+Names follow the add-on language; tick others to see several at once (e.g. Drunk / Borracho).	Names follow the add-on language; tick others to see several at once (e.g. Drunk / Borracho).
+Necromancer	Necromancer
+Needs the API key (inventories and characters permissions). Shows as "(have 5)".	Needs the API key (inventories and characters permissions). Shows as "(have 5)".
+Needs the API key; wait for the first check.	Needs the API key; wait for the first check.
+Never clean this tab	Never clean this tab
+Never show again	Never show again
+New	New
+New York	New York
+New conversation	New conversation
+New event	New event
+New phrase	New phrase
+Next line	Next line
+Next, your time: %s (in %s)	Next, your time: %s (in %s)
+Nickname (how you want to see them)	Nickname (how you want to see them)
+No	No
+No adverts yet.	No adverts yet.
+No crafting recipe in the API (it may come from the Mystic Forge, a vendor or an achievement). Check the wiki from its details.	No crafting recipe in the API (it may come from the Mystic Forge, a vendor or an achievement). Check the wiki from its details.
+No messages in this tab.	No messages in this tab.
+No motion (no blinking or animated GIFs)	No motion (no blinking or animated GIFs)
+No notices (just see them in the window)	No notices (just see them in the window)
+No results.	No results.
+No sound	No sound
+No valid code in the clipboard.	No valid code in the clipboard.
+None match. If you know the code, name it above.	None match. If you know the code, name it above.
+Normal	Normal
+Not a known waypoint.	Not a known waypoint.
+Not a valid code.	Not a valid code.
+Not sold on the Trading Post.	Not sold on the Trading Post.
+Note	Note
+Note 	Note 
+Notepad and timers	Notepad and timers
+Notepad###tcp_notes	Notepad###tcp_notes
+Notes	Notes
+Nothing	Nothing
+Nothing matches.	Nothing matches.
+Nothing new yet.	Nothing new yet.
+Nothing pending	Nothing pending
+Nothing to translate.	Nothing to translate.
+Nothing yet.	Nothing yet.
+Notices	Notices
+Notify about sales	Notify about sales
+Notify about things waiting to be collected	Notify about things waiting to be collected
+Notify when a favorite drops below the price you set	Notify when a favorite drops below the price you set
+Now	Now
+OK	OK
+Objective	Objective
+Off by default. It sounds even if other sounds are muted, but not in Do not disturb. It can be toggled with a hotkey (Settings > Keys).	Off by default. It sounds even if other sounds are muted, but not in Do not disturb. It can be toggled with a hotkey (Settings > Keys).
+Off: the price only shows on the hover card (with the total for several units).	Off: the price only shows on the hover card (with the total for several units).
+Official API key (Trading Post, shopping list and gains). Permissions: "account", "tradingpost", "inventories", "characters", "wallet" and "progression". Stored on your PC, only sent to ArenaNet.	Official API key (Trading Post, shopping list and gains). Permissions: "account", "tradingpost", "inventories", "characters", "wallet" and "progression". Stored on your PC, only sent to ArenaNet.
+Ollama (on your PC)	Ollama (on your PC)
+On your list: %d of %d still missing	On your list: %d of %d still missing
+On your list: complete (%d of %d)	On your list: complete (%d of %d)
+On-screen alerts	On-screen alerts
+On-screen alerts (Post, events, AFK)	On-screen alerts (Post, events, AFK)
+On: the default instructions are for a Guild Wars 2 assistant (or that note is added to yours) and "Ask the AI about this message" says it is from the game chat. Off: asks in general.	On: the default instructions are for a Guild Wars 2 assistant (or that note is added to yours) and "Ask the AI about this message" says it is from the game chat. Off: asks in general.
+One by one	One by one
+One date only (YYYY-MM-DD, optional)	One date only (YYYY-MM-DD, optional)
+One step left (first time only):	One step left (first time only):
+Only bosses	Only bosses
+Only followed	Only followed
+Only friends	Only friends
+Only if I am away (other window or idle)	Only if I am away (other window or idle)
+Only if it contains	Only if it contains
+Only if it is worth at least	Only if it is worth at least
+Only mentions	Only mentions
+Only sales while you play	Only sales while you play
+Only the last minutes	Only the last minutes
+Only the number of the unknown thing is sent to the official wiki, and its answer (name and description) is saved. At most 60 per session.	Only the number of the unknown thing is sent to the official wiki, and its answer (name and description) is saved. At most 60 per session.
+Only what sold while you were away (on login)	Only what sold while you were away (on login)
+Only when pressed: sends this code to wiki.guildwars2.com and, if it has a page, uses its title as the name (saved in your names).	Only when pressed: sends this code to wiki.guildwars2.com and, if it has a page, uses its title as the name (saved in your names).
+Only while the game is in front	Only while the game is in front
+Only while the game is in the background	Only while the game is in the background
+Opacity and combat	Opacity and combat
+Opacity of each window	Opacity of each window
+Open Nexus and go to the addon library.	Open Nexus and go to the addon library.
+Open a tab per whisper conversation	Open a tab per whisper conversation
+Open backgrounds folder	Open backgrounds folder
+Open chat	Open chat
+Open emojis folder	Open emojis folder
+Open folder	Open folder
+Open fonts folder	Open fonts folder
+Open friends list	Open friends list
+Open languages folder	Open languages folder
+Open settings	Open settings
+Open sounds folder	Open sounds folder
+Open wiki	Open wiki
+Open world	Open world
+OpenAI-compatible (OpenAI, OpenRouter, Groq, Ollama, LM Studio...)	OpenAI-compatible (OpenAI, OpenRouter, Groq, Ollama, LM Studio...)
+Order: the one you chose, MyMemory, Lingva and Apertium. A service that fails for quota or being down rests ten minutes. With "Your AI" the service never changes.	Order: the one you chose, MyMemory, Lingva and Apertium. A service that fails for quota or being down rests ten minutes. With "Your AI" the service never changes.
+Outfit	Outfit
+Own message colour	Own message colour
+Own: 	Own: 
+P	P
+Panel colour	Panel colour
+Panel opacity	Panel opacity
+Party	Party
+Paste	Paste
+Paste a [&...] code to see what it is.	Paste a [&...] code to see what it is.
+Paste a design	Paste a design
+Paste a skill/effect code or its number.	Paste a skill/effect code or its number.
+Paste a webhook URL from your channel. Only what you select and confirm is sent. Do not share that URL.	Paste a webhook URL from your channel. Only what you select and confirm is sent. Do not share that URL.
+People	People
+Per friend (takes priority)	Per friend (takes priority)
+Per tab	Per tab
+Person	Person
+Peru	Peru
+Pin to top	Pin to top
+Pin to top (kept between sessions)	Pin to top (kept between sessions)
+Pistol	Pistol
+Place	Place
+Places	Places
+Play sound	Play sound
+Player 	Player 
+Plays for	Plays for
+Point of interest	Point of interest
+Polish	Polish
+Portuguese	Portuguese
+Power	Power
+Precision	Precision
+Presets Minimal Normal Full	Presets Minimal Normal Full
+Press the key... (Esc cancels)	Press the key... (Esc cancels)
+Preview and bubble	Preview and bubble
+Preview new messages while hidden	Preview new messages while hidden
+Preview seconds	Preview seconds
+Price	Price
+Price drop! Now 	Price drop! Now 
+Price shown	Price shown
+Price, icon and name on chat items	Price, icon and name on chat items
+Private note	Private note
+Profiles (store tabs and look)	Profiles (store tabs and look)
+Provider	Provider
+PvP	PvP
+PvP game	PvP game
+Quantity	Quantity
+Quick phrases	Quick phrases
+Quiet (min)##fq	Quiet (min)##fq
+Quiet (min)##q	Quiet (min)##q
+Quiet after a sound (min, 0 = off)	Quiet after a sound (min, 0 = off)
+Quote (to paste in game)	Quote (to paste in game)
+Ranger	Ranger
+Read from the wiki what the API does not know (skills and places)	Read from the wiki what the API does not know (skills and places)
+Read in one tab = read everywhere	Read in one tab = read everywhere
+Read name from the wiki	Read name from the wiki
+Recipe	Recipe
+Recipe #	Recipe #
+Recipe and its cost	Recipe and its cost
+Recipe: 	Recipe: 
+Register key	Register key
+Registered key	Registered key
+Regular shortcuts are set in Nexus > Options > Keybinds (look for "TyriaChat"). None are set by default.	Regular shortcuts are set in Nexus > Options > Keybinds (look for "TyriaChat"). None are set by default.
+Reload	Reload
+Reload languages	Reload languages
+Reminder	Reminder
+Remove	Remove
+Remove done	Remove done
+Remove friend	Remove friend
+Remove the translation	Remove the translation
+Repeat every (minutes, 0 = once)	Repeat every (minutes, 0 = once)
+Reply with just the word OK.	Reply with just the word OK.
+Reset	Reset
+Restore	Restore
+Restored: 	Restored: 
+Resume all	Resume all
+Retry	Retry
+Retry now	Retry now
+Retry the translation	Retry the translation
+Retrying	Retrying
+Revenant	Revenant
+Rifle	Rifle
+Rise	Rise
+Route 	Route 
+Route finished!	Route finished!
+Routes	Routes
+Rule 	Rule 
+Rule sound	Rule sound
+Running now (%d)###running	Running now (%d)###running
+Russian	Russian
+S	S
+Sa	Sa
+Sale and delivery notices	Sale and delivery notices
+Sales	Sales
+Same as general	Same as general
+Same as the add-on	Same as the add-on
+Save	Save
+Save a backup now	Save a backup now
+Save code to the book	Save code to the book
+Save current	Save current
+Save to notepad	Save to notepad
+Saved automatically. With your key, what you get is subtracted (takes a few minutes).	Saved automatically. With your key, what you get is subtracted (takes a few minutes).
+Saved backups (newest last):	Saved backups (newest last):
+Saved chat	Saved chat
+Saved: 	Saved: 
+Say	Say
+Say if the item is on your shopping list	Say if the item is on your shopping list
+Scepter	Scepter
+Screenshot mode	Screenshot mode
+Screenshot mode: hide names	Screenshot mode: hide names
+Screenshot mode: right click a message to leave	Screenshot mode: right click a message to leave
+Search	Search
+Search "Events: Chat" and press Install.	Search "Events: Chat" and press Install.
+Search (any language, typos allowed)	Search (any language, typos allowed)
+Search an item, or press "Crafting" on its details.	Search an item, or press "Crafting" on its details.
+Search event or map (typos ok)	Search event or map (typos ok)
+Search messages	Search messages
+Search settings... (e.g. sound, AFK, price, opacity)	Search settings... (e.g. sound, AFK, price, opacity)
+Search text or name	Search text or name
+Search the wiki	Search the wiki
+Search what you want to craft	Search what you want to craft
+Seconds between sounds	Seconds between sounds
+Seconds on screen	Seconds on screen
+Select	Select
+Select messages (or Ctrl/Shift + click)	Select messages (or Ctrl/Shift + click)
+Sell price (what you pay to buy)	Sell price (what you pay to buy)
+Selling	Selling
+Send	Send
+Send %d messages to your Discord channel?	Send %d messages to your Discord channel?
+Send with the latest chat messages	Send with the latest chat messages
+Sends this message's text to the chosen translation service.	Sends this message's text to the chosen translation service.
+Separate window	Separate window
+Server address	Server address
+Service	Service
+Session length	Session length
+Session summary	Session summary
+Session summary###tcp_summary	Session summary###tcp_summary
+Set a price in "alert below" and you get a notice when the item is at or under it (100 silver = 1 gold).	Set a price in "alert below" and you get a notice when the item is at or under it (100 silver = 1 gold).
+Settings	Settings
+Settings backup	Settings backup
+Share	Share
+Shared	Shared
+Shield	Shield
+Shopping list	Shopping list
+Shopping list: you have all the	Shopping list: you have all the
+Shortbow	Shortbow
+Show "Translate" when right-clicking a message	Show "Translate" when right-clicking a message
+Show "While you were away" with what you missed	Show "While you were away" with what you missed
+Show Twitch chat (read only, no account)	Show Twitch chat (read only, no account)
+Show again	Show again
+Show an on-screen idle counter	Show an on-screen idle counter
+Show it only while the mouse is over the chat	Show it only while the mouse is over the chat
+Show name and price on chat codes	Show name and price on chat codes
+Show time	Show time
+Silent	Silent
+Siren	Siren
+Skill	Skill
+Skill/effect	Skill/effect
+Skills	Skills
+Skills:	Skills:
+Skip sales below (silver)	Skip sales below (silver)
+Skip what I already did today	Skip what I already did today
+Small always-on upcoming list	Small always-on upcoming list
+Small event list	Small event list
+Sold (90 days, latest 50)	Sold (90 days, latest 50)
+Sold (x	Sold (x
+Sound	Sound
+Sound and alerts	Sound and alerts
+Sounds	Sounds
+Sounds on	Sounds on
+Spain	Spain
+Spanish	Spanish
+Sparkle	Sparkle
+Sq	Sq
+Squad	Squad
+Staff	Staff
+Star items in Search or from their details.	Star items in Search or from their details.
+Start	Start
+Start over	Start over
+Starting: %s (%s)	Starting: %s (%s)
+Stats	Stats
+Status	Status
+Style	Style
+Style and note...	Style and note...
+Su	Su
+Subtract what I own	Subtract what I own
+Summary	Summary
+Swedish	Swedish
+Sword	Sword
+Sys	Sys
+System	System
+TLS failure	TLS failure
+Tab	Tab
+Tab background	Tab background
+Tab sound (only friends / only mentions)	Tab sound (only friends / only mentions)
+Tabs	Tabs
+Tabs only	Tabs only
+Tabs: channels, name, colour	Tabs: channels, name, colour
+Taskbar flashing	Taskbar flashing
+Taxi or event	Taxi or event
+Tell me when I have things to pick up	Tell me when I have things to pick up
+Tell me when I sell something	Tell me when I sell something
+Tell me when it switches service	Tell me when it switches service
+Test a code [&...]	Test a code [&...]
+Test notice	Test notice
+Test the connection	Test the connection
+Test translating	Test translating
+Text	Text
+Text size	Text size
+Text size of Upcoming and the small list	Text size of Upcoming and the small list
+Th	Th
+That URL is not a Discord webhook.	That URL is not a Discord webhook.
+That file does not look like a valid backup.	That file does not look like a valid backup.
+That is not a chat code.	That is not a chat code.
+That key does not look right.	That key does not look right.
+The AI knows we are talking about Guild Wars 2	The AI knows we are talking about Guild Wars 2
+The API does not know it.	The API does not know it.
+The API rejects the key or it lacks permissions	The API rejects the key or it lacks permissions
+The Guild Wars 2 API does not know this code (it happens with some effects and with brand-new things).	The Guild Wars 2 API does not know this code (it happens with some effects and with brand-new things).
+The address must start with https:// (or http://localhost for a local model).	The address must start with https:// (or http://localhost for a local model).
+The catalogue could not be downloaded.	The catalogue could not be downloaded.
+The game does not tell who is online; the last thing they wrote is shown.	The game does not tell who is online; the last thing they wrote is shown.
+The game may log you out. Move or press a key.	The game may log you out. Move or press a key.
+The latest hidden ones come back	The latest hidden ones come back
+The message is already in the target language.	The message is already in the target language.
+The message is too long for this service.	The message is too long for this service.
+The official API refreshes this data every 5 minutes.	The official API refreshes this data every 5 minutes.
+The reply has no text.	The reply has no text.
+The wiki does not know it.	The wiki does not know it.
+Their font (.ttf)	Their font (.ttf)
+Their sound	Their sound
+Themes:	Themes:
+Then paste it into the game chat yourself.	Then paste it into the game chat yourself.
+They may include other people's names and messages.	They may include other people's names and messages.
+They return for a while (the time above) then hide again. Each tab can override this in its own settings.	They return for a while (the time above) then hide again. Each tab can override this in its own settings.
+They stay in the history: scrolling up over the chat brings them back.	They stay in the history: scrolling up over the chat brings them back.
+Thief	Thief
+Thinking	Thinking
+This one sounds even if your other sounds are muted. It counts key presses, clicks, movement, camera turns and combat (never which keys). The game's own kick warning is not a chat message, so this is an estimate.	This one sounds even if your other sounds are muted. It counts key presses, clicks, movement, camera turns and combat (never which keys). The game's own kick warning is not a chat message, so this is an estimate.
+This replaces your current settings with the backup's.	This replaces your current settings with the backup's.
+Thud	Thud
+Time is up	Time is up
+Timeline	Timeline
+Timer	Timer
+Timers	Timers
+Times you were mentioned	Times you were mentioned
+Title	Title
+To 	To 
+To collect	To collect
+To pick up:	To pick up:
+To see your data, add your API key in Settings > Connections.	To see your data, add your API key in Settings > Connections.
+To use it, enter your API key (or a local model's address) in this window's Settings tab.	To use it, enter your API key (or a local model's address) in this window's Settings tab.
+Toolbar buttons (order, hide)	Toolbar buttons (order, hide)
+Top	Top
+Torch	Torch
+Total and, in brackets, each one	Total and, in brackets, each one
+Total left:	Total left:
+Total only	Total only
+Toughness	Toughness
+Track what I gain	Track what I gain
+Track what I gain (a few minutes late)	Track what I gain (a few minutes late)
+Trading Post	Trading Post
+Trading Post and crafting	Trading Post and crafting
+Trading Post and crafting###tcp_tp	Trading Post and crafting###tcp_tp
+Trading Post notice sound	Trading Post notice sound
+Trading Post notices (sales, minimum gold)	Trading Post notices (sales, minimum gold)
+Trading Post price	Trading Post price
+Trading Post sales	Trading Post sales
+Trading Post sections	Trading Post sections
+Trading Post test notice	Trading Post test notice
+Trait	Trait
+Traits	Traits
+Translate	Translate
+Translate incoming messages automatically	Translate incoming messages automatically
+Translate to	Translate to
+Translate to##box	Translate to##box
+Translated with	Translated with
+Translated: %d · failed: %d	Translated: %d · failed: %d
+Translating sends the message text (without chat codes or links, and without who wrote it) to the chosen service. Nothing is sent unless you press "Translate" or turn on automatic translation.	Translating sends the message text (without chat codes or links, and without who wrote it) to the chosen service. Nothing is sent unless you press "Translate" or turn on automatic translation.
+Translating...	Translating...
+Translator	Translator
+Translator and AI (also in the assistant button)	Translator and AI (also in the assistant button)
+Translator status	Translator status
+Translator: 	Translator: 
+Tu	Tu
+Turkish	Turkish
+Turns the conversation remembers	Turns the conversation remembers
+Tw	Tw
+Twitch	Twitch
+Type	Type
+Type/id	Type/id
+Tyria Chat+ - Getting started###tcp_setup	Tyria Chat+ - Getting started###tcp_setup
+Tyria Chat+ - Settings###tcp_cfg	Tyria Chat+ - Settings###tcp_cfg
+UK	UK
+Undo	Undo
+Undo delete	Undo delete
+Unfavorite	Unfavorite
+Unit price only	Unit price only
+Unknown	Unknown
+Unlock	Unlock
+Unmute	Unmute
+Unread counter	Unread counter
+Until you come back to the game	Until you come back to the game
+Up to four addresses separated by spaces; if one does not answer the next is tried. Lingva is a free front-end that uses Google Translate; public servers are run by volunteers and may go down.	Up to four addresses separated by spaces; if one does not answer the next is tried. Lingva is a free front-end that uses Google Translate; public servers are run by volunteers and may go down.
+Upcoming	Upcoming
+Update	Update
+Update now	Update now
+Update schedule from the wiki (daily)	Update schedule from the wiki (daily)
+Use	Use
+Use the same key as the game: press the button, then the key you use to hide the GW2 chat. The game still receives it.	Use the same key as the game: press the button, then the key you use to hide the GW2 chat. The game still receives it.
+Using	Using
+Utility	Utility
+Vendor value	Vendor value
+Vitality	Vitality
+Volume and sounds	Volume and sounds
+W	W
+Waiting for messages. If none show up, install "Events: Chat" from the Nexus library.	Waiting for messages. If none show up, install "Events: Chat" from the Nexus library.
+Waiting for you at the Trading Post: 	Waiting for you at the Trading Post: 
+Wardrobe skin	Wardrobe skin
+Warhorn	Warhorn
+Warn about followed events	Warn about followed events
+Warn after (idle minutes)	Warn after (idle minutes)
+Warning sound	Warning sound
+Warrior	Warrior
+Waypoint	Waypoint
+Waypoint and chat code book	Waypoint and chat code book
+Waypoint or code (optional)	Waypoint or code (optional)
+We	We
+Weapon strength	Weapon strength
+Weapons	Weapons
+Weapons: 	Weapons: 
+Website links	Website links
+What counts:	What counts:
+What does this Guild Wars 2 chat message mean?	What does this Guild Wars 2 chat message mean?
+What does this chat message mean?	What does this chat message mean?
+What each item in chat shows:	What each item in chat shows:
+What for (meta, boss...)	What for (meta, boss...)
+When	When
+When hidden, show	When hidden, show
+When seen	When seen
+When shown	When shown
+When someone talks	When someone talks
+When someone talks##fr	When someone talks##fr
+When sounds play (in or out of game)	When sounds play (in or out of game)
+When they play	When they play
+When to notify	When to notify
+When you come back from minimizing	When you come back from minimizing
+When you log in, everything sold while you were away arrives as one summary. They need an API key.	When you log in, everything sold while you were away arrives as one summary. They need an API key.
+When you sell	When you sell
+Which groups are shown:	Which groups are shown:
+While you were away	While you were away
+Whisper	Whisper
+Whispers	Whispers
+Whispers are not translated automatically unless you tick that channel. Only other people's messages in a language that is recognised are translated.	Whispers are not translated automatically unless you tick that channel. Only other people's messages in a language that is recognised are translated.
+Whispers from	Whispers from
+Wiki not responding: using saved data.	Wiki not responding: using saved data.
+Window	Window
+Windows	Windows
+Windows: opacity of each	Windows: opacity of each
+With an API key ("progression" permission), world bosses are ticked automatically.	With an API key ("progression" permission), world bosses are ticked automatically.
+With buttons or links the card can be clicked; without them the mouse goes through it.	With buttons or links the card can be clicked; without them the mouse goes through it.
+With several units	With several units
+With several units, work out the stack total	With several units, work out the stack total
+Worked out on your PC from what is on screen.	Worked out on your PC from what is on screen.
+WvW	WvW
+WvW objective	WvW objective
+WvW objective 	WvW objective 
+WvW objective #	WvW objective #
+Yes, delete	Yes, delete
+Yes, restore	Yes, restore
+You	You
+You are a general assistant. Reply in the person's language, briefly and clearly. If you are not sure about something, say so instead of making it up.	You are a general assistant. Reply in the person's language, briefly and clearly. If you are not sure about something, say so instead of making it up.
+You are an assistant for Guild Wars 2 players. Reply in the player's language, briefly and clearly. If you are not sure about a game fact, say so instead of making it up. You have no access to the game or the account.	You are an assistant for Guild Wars 2 players. Reply in the player's language, briefly and clearly. If you are not sure about a game fact, say so instead of making it up. You have no access to the game or the account.
+You get if it all sells (after 15% fee):	You get if it all sells (after 15% fee):
+You have not named any code yet.	You have not named any code yet.
+You have:	You have:
+You have: checking your account...	You have: checking your account...
+Your AI (the one in this section)	Your AI (the one in this section)
+Your API key is missing (in this section's settings).	Your API key is missing (in this section's settings).
+Your DeepL key is missing.	Your DeepL key is missing.
+Your character name already counts as a mention. Separate with commas.	Your character name already counts as a mention. Separate with commas.
+Your current keys are kept if the backup has none.	Your current keys are kept if the backup has none.
+Your own sounds	Your own sounds
+Your own step (text)	Your own step (text)
+Your sounds: copy .wav, .mp3 or .ogg files (up to 15 seconds) into the folder and they will show up in the lists.	Your sounds: copy .wav, .mp3 or .ogg files (up to 15 seconds) into the folder and they will show up in the lists.
+Your time	Your time
+[&...] optional	[&...] optional
+account bound: must be earned	account bound: must be earned
+alert below (silver)	alert below (silver)
+all tabs	all tabs
+always	always
+bottom	bottom
+channel name or link	channel name or link
+code [&...] or number	code [&...] or number
+comma separated	comma separated
+comma separated words	comma separated words
+connection dropped	connection dropped
+connection refused	connection refused
+default	default
+done	done
+download failed	download failed
+duration (min)	duration (min)
+each	each
+empty = anyone; names separated by commas	empty = anyone; names separated by commas
+fails	fails
+hour	hour
+https://wiki.guildwars2.com/index.php	https://wiki.guildwars2.com/index.php
+in %s	in %s
+in the time of	in the time of
+invalid certificate	invalid certificate
+items	items
+items for	items for
+loading	loading
+middle	middle
+minutes before	minutes before
+missing	missing
+name	name
+network error	network error
+never	never
+no connection	no connection
+none	none
+not on the TP	not on the TP
+not on the TP (vendor, achievement...)	not on the TP (vendor, achievement...)
+now (%s)	now (%s)
+only if craftable	only if craftable
+only if craftable##nc	only if craftable##nc
+optional	optional
+over	over
+paused	paused
+places	places
+quantity	quantity
+quota used up	quota used up
+ready	ready
+repeat every (min, 0 = no)	repeat every (min, 0 = no)
+returned the same text	returned the same text
+running	running
+search the wiki...	search the wiki...
+server name not found	server name not found
+service down	service down
+silent	silent
+skills	skills
+sound	sound
+timed out	timed out
+too long	too long
+top	top
+traits	traits
+unknown to the API	unknown to the API
+want	want
+warn minutes before	warn minutes before
+with	with
+words separated by commas	words separated by commas
+your AI	your AI
+your name	your name
+, +	, +
+have	have
+utc	utc
