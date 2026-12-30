@@ -2,6 +2,11 @@
 
 A customizable chat window for Guild Wars 2, built as a [Raidcore Nexus](https://raidcore.gg/Nexus) addon. Free, community-made, and everything is optional: it starts simple and you turn on what you want.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-cover.png" alt="Tyria Chat+ overview" width="49%">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-features.png" alt="Tyria Chat+ features" width="49%">
+</p>
+
 ## Install
 
 1. Install [Raidcore Nexus](https://raidcore.gg/Nexus).
