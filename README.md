@@ -4,6 +4,9 @@
   <a href="https://github.com/wloi11/TyriaChatPlus/releases/latest">
     <img src="https://img.shields.io/badge/Download-Latest%20Release-7A2EF7?style=for-the-badge&logo=github&logoColor=white" alt="Download the latest release">
   </a>
+  <a href="https://raidcore.gg/gw2/addons/tyriachatplus">
+    <img src="https://img.shields.io/badge/Install-via%20Nexus-1F8A70?style=for-the-badge" alt="Install via Raidcore Nexus">
+  </a>
 </p>
 
 A customizable chat window for Guild Wars 2, built as a [Raidcore Nexus](https://raidcore.gg/Nexus) addon. Free, community-made, and everything is optional: it starts simple and you turn on what you want.
@@ -82,8 +85,8 @@ Everything here is optional.
 ## Install
 
 1. Install [Raidcore Nexus](https://raidcore.gg/Nexus).
-2. Download `TyriaChatPlus.dll` from the [latest release](https://github.com/wloi11/TyriaChatPlus/releases/latest) and copy it into the Guild Wars 2 `addons` folder.
-3. Enable **Tyria Chat+** in Nexus.
+2. Install and enable it through the [Tyria Chat+ page on Raidcore](https://raidcore.gg/gw2/addons/tyriachatplus), or manually download `TyriaChatPlus.dll` from the [latest release](https://github.com/wloi11/TyriaChatPlus/releases/latest) and copy it into the Guild Wars 2 `addons` folder.
+3. If you installed it manually, enable **Tyria Chat+** in Nexus.
 4. On first run a window helps you install **Events: Chat** from the Nexus library. Without it no game messages arrive.
 5. Hotkeys ship unbound: assign them, if you like, in the Nexus keybind options.
 
