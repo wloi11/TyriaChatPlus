@@ -3,8 +3,74 @@
 A customizable chat window for Guild Wars 2, built as a [Raidcore Nexus](https://raidcore.gg/Nexus) addon. Free, community-made, and everything is optional: it starts simple and you turn on what you want.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-cover.png" alt="Tyria Chat+ overview" width="49%">
-  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-features.png" alt="Tyria Chat+ features" width="49%">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-cover.png" alt="Tyria Chat+ overview" width="100%">
+</p>
+
+## Features
+
+Everything here is optional.
+
+### Tabs and filters
+
+- Your own tabs (channels, name, colour, filter, sound) and pop-out windows.
+- Unread counters, also while the chat is hidden, minimized or in indicators-only view.
+- Copy one or many messages, search, pin, delete from your window.
+- Your own rules: highlight, play a sound, hide or count as a mention based on words or people.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-2-tabs.png" alt="Tabs and filters" width="800">
+</p>
+
+### Friends and sounds
+
+- Friends with their own colour, nickname, note and sound; mute anyone; anti-spam.
+- 24 built-in sounds plus your own.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-3-friends.png" alt="Friends and sounds" width="800">
+</p>
+
+### Make it yours
+
+- PNG, JPG or GIF backgrounds, themes, fonts, opacity and combat behaviour.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-1-themes.png" alt="Make it yours" width="800">
+</p>
+
+### Translator and AI
+
+- Message translator (manual or automatic) and an AI assistant using your own key or a local model.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-4-translator.png" alt="Translator and AI" width="800">
+</p>
+
+### Event timers
+
+- Event timers with alerts, your own events and routes.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-5-events.png" alt="Event timers" width="800">
+</p>
+
+### Trading Post and crafting
+
+- Trading Post: prices, favourites with price alerts, shopping list, crafting, sales and gains.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-6-trading.png" alt="Trading Post and crafting" width="800">
+</p>
+
+### Notes, chat codes and more
+
+- Chat codes: hover cards, search for waypoints, items, skills and traits.
+- Notepad, timers, code book, groups around you, idle warning.
+- Session summary and settings backup.
+- Read a Twitch channel's chat; send selected messages to a Discord webhook.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wloi11/TyriaChatPlus/refs/heads/Assets/TyriaChatPlus-7-extras.png" alt="Notes, chat codes and more" width="800">
 </p>
 
 ## Install
@@ -18,26 +84,6 @@ A customizable chat window for Guild Wars 2, built as a [Raidcore Nexus](https:/
 **Updating:** Nexus detects new versions published here. By hand: close the game and replace `TyriaChatPlus.dll`. Your settings are kept.
 
 **Bugs and ideas:** open an [issue](https://github.com/wloi11/TyriaChatPlus/issues).
-
-## Features
-
-**Chat**
-- Your own tabs (channels, name, colour, filter, sound) and pop-out windows.
-- Unread counters, also while the chat is hidden, minimized or in indicators-only view.
-- Copy one or many messages, search, pin, delete from your window.
-- Friends with their own colour, nickname, note and sound; mute anyone; anti-spam.
-- Your own rules: highlight, play a sound, hide or count as a mention based on words or people.
-- PNG, JPG or GIF backgrounds, themes, fonts, opacity and combat behaviour.
-- 24 built-in sounds plus your own.
-- Read a Twitch channel's chat; send selected messages to a Discord webhook.
-
-**Optional extras**
-- Message translator (manual or automatic) and an AI assistant using your own key or a local model.
-- Event timers with alerts, your own events and routes.
-- Trading Post: prices, favourites with price alerts, shopping list, crafting, sales and gains.
-- Chat codes: hover cards, search for waypoints, items, skills and traits.
-- Notepad, timers, code book, groups around you, idle warning.
-- Session summary and settings backup.
 
 ## Languages
 
