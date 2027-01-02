@@ -1,5 +1,11 @@
 # Tyria Chat+ 1.0.0
 
+<p align="center">
+  <a href="https://github.com/wloi11/TyriaChatPlus/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Latest%20Release-7A2EF7?style=for-the-badge&logo=github&logoColor=white" alt="Download the latest release">
+  </a>
+</p>
+
 A customizable chat window for Guild Wars 2, built as a [Raidcore Nexus](https://raidcore.gg/Nexus) addon. Free, community-made, and everything is optional: it starts simple and you turn on what you want.
 
 <p align="center">
