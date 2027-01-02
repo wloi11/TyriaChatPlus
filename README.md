@@ -85,7 +85,7 @@ Everything here is optional.
 ## Install
 
 1. Install [Raidcore Nexus](https://raidcore.gg/Nexus).
-2. In game, open the Nexus library, search for **Tyria Chat+** and install it. Or download `TyriaChatPlus.dll` from the [latest release](https://github.com/wloi11/TyriaChatPlus/releases/latest) and copy it into the Guild Wars 2 `addons` folder.
+2. In game, open the [Nexus library](https://raidcore.gg/Nexus), search for **Tyria Chat+** and install it. Or download `TyriaChatPlus.dll` from the [latest release](https://github.com/wloi11/TyriaChatPlus/releases/latest) and copy it into the Guild Wars 2 `addons` folder.
 3. If you installed it manually, enable **Tyria Chat+** in Nexus.
 4. On first run a window helps you install **Events: Chat** from the Nexus library. Without it no game messages arrive.
 5. Hotkeys ship unbound: assign them, if you like, in the Nexus keybind options.
